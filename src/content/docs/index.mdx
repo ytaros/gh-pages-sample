@@ -1,0 +1,36 @@
+---
+title: GH Pages 練習サイト
+description: Astro Starlight と GitHub Pages で作った練習用のドキュメントサイトです。
+template: splash
+hero:
+  tagline: Astro Starlight で作り、GitHub Pages のブランチ配信で公開しています。
+  image:
+    file: ../../assets/houston.webp
+  actions:
+    - text: はじめに
+      link: guides/getting-started/
+      icon: right-arrow
+    - text: Starlight のドキュメント
+      link: https://starlight.astro.build/ja/
+      icon: external
+      variant: minimal
+---
+
+import { Card, CardGrid } from '@astrojs/starlight/components';
+
+## このサイトについて
+
+<CardGrid stagger>
+	<Card title="静的サイト" icon="document">
+		サーバーやデータベースは使わず、HTML・CSS・JS だけで動きます。
+	</Card>
+	<Card title="全文検索" icon="magnifier">
+		右上の検索ボックスから、Pagefind による全文検索が使えます。
+	</Card>
+	<Card title="ブランチ配信" icon="seti:git">
+		`gh-pages` ブランチの `/docs` フォルダを GitHub Pages が配信します。
+	</Card>
+	<Card title="PR で更新" icon="pencil">
+		feature ブランチから `gh-pages` への PR をマージすると公開されます。
+	</Card>
+</CardGrid>
