@@ -1,0 +1,20 @@
+/*
+ * アクセントカラー：パステルラベンダー
+ * accent-low  … 背景やハイライトに使う淡い色
+ * accent      … リンクやボタンに使うメインの色
+ * accent-high … アクセント上の文字など、濃い（明るい）色
+ */
+
+/* ダークモード（Starlight のデフォルト） */
+:root {
+	--sl-color-accent-low: #2e2550;
+	--sl-color-accent: #b8a5f5;
+	--sl-color-accent-high: #ebe5ff;
+}
+
+/* ライトモード：文字が読めるよう accent はやや濃いめ、背景側をパステルに */
+:root[data-theme='light'] {
+	--sl-color-accent-low: #ece6ff;
+	--sl-color-accent: #6d4fd8;
+	--sl-color-accent-high: #3b2a7a;
+}

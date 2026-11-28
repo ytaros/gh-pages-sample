@@ -12,6 +12,7 @@ export default defineConfig({
 	integrations: [
 		starlight({
 			title: 'GH Pages 練習',
+			customCss: ['./src/styles/custom.css'],
 			defaultLocale: 'root',
 			locales: { root: { label: '日本語', lang: 'ja' } },
 			social: [{ icon: 'github', label: 'GitHub', href: 'https://github.com/ytaros/gh-pages-sample' }],
@@ -21,6 +22,8 @@ export default defineConfig({
 					items: [
 						{ label: 'はじめに', slug: 'guides/getting-started' },
 						{ label: '運用フロー', slug: 'guides/workflow' },
+						// public/lp/ のオリジナル HTML ページへのリンク（Starlight が base を自動で付けるので /lp/ でよい）
+						{ label: 'オリジナル HTML', link: '/lp/' },
 					],
 				},
 				{
