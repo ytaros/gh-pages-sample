@@ -1,0 +1,2 @@
+# docs/ はビルド結果。PR の差分表示で折りたたむ
+docs/** linguist-generated=true
