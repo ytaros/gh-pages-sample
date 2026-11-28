@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ja">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>オリジナル HTML ページ | GH Pages 練習</title>
+	<!-- public/ のファイルは base が付与されないため、相対パスで読み込む -->
+	<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+	<header class="hero">
+		<p class="badge">public/lp/index.html</p>
+		<h1>オリジナルの HTML ページ</h1>
+		<p class="lead">Starlight を通さず、書いた HTML がそのまま配信されています。</p>
+		<a class="button" href="../">ドキュメントに戻る</a>
+	</header>
+
+	<main class="cards">
+		<section class="card">
+			<h2>そのままコピー</h2>
+			<p><code>public/</code> 配下はビルド時に加工されず、<code>docs/</code> にそのままコピーされます。</p>
+		</section>
+		<section class="card">
+			<h2>相対パスで書く</h2>
+			<p>base（<code>/gh-pages-sample</code>）が自動で付かないので、CSS やリンクは相対パスで指定します。</p>
+		</section>
+		<section class="card">
+			<h2>検索の対象外</h2>
+			<p>Starlight の検索には出てきません。含めたい場合は <code>data-pagefind-body</code> を付けます。</p>
+		</section>
+	</main>
+
+	<footer class="footer">
+		<p>Hosted on GitHub Pages</p>
+	</footer>
+</body>
+</html>

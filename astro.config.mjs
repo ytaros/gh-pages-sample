@@ -22,6 +22,8 @@ export default defineConfig({
 					items: [
 						{ label: 'はじめに', slug: 'guides/getting-started' },
 						{ label: '運用フロー', slug: 'guides/workflow' },
+						// public/lp/ のオリジナル HTML ページへのリンク（Starlight が base を自動で付けるので /lp/ でよい）
+						{ label: 'オリジナル HTML', link: '/lp/' },
 					],
 				},
 				{
